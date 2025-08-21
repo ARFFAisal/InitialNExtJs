@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js Product App
 
-## Getting Started
+## Project Description
+This is a simple **Next.js 15** application demonstrating public and protected routes with **NextAuth.js authentication**. Users can view a landing page, browse products, view product details, and log in to access a protected page to add new products.
 
-First, run the development server:
+The app uses **Next.js App Router**, **Route Handlers for API**, and a mock JSON file as the backend for storing products. It includes a basic styled layout with header, footer, and forms.
 
+---
+
+## Live Demo
+[Live Site](https://initialnextjs.vercel.app/)
+
+## GitHub Repository
+[GitHub Repo](https://github.com/ARFFAisal/InitialNExtJs)
+
+---
+
+## Setup & Installation
+
+1. **Clone the repository**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/ARFFAisal/InitialNExtJs.git
+cd InitialNExtJs
